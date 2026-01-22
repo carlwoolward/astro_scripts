@@ -38,7 +38,7 @@ requires 1.2.0
 cd lights
 link light -out=../process
 cd ../process
-
+#tes
 # Calibrate Light Frames
 calibrate light -cfa -equalize_cfa
 
